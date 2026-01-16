@@ -5,7 +5,7 @@ export default function Home() {
       <nav className="fixed top-0 left-0 right-0 z-50 border-b border-white/5 bg-[#0a0a0a]/80 backdrop-blur-xl">
         <div className="mx-auto max-w-6xl px-6 py-4 flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <span className="text-2xl">🚀</span>
+            <span className="text-2xl rocket-float">🚀</span>
             <span className="text-xl font-semibold text-white">Claude Hero</span>
           </div>
           <div className="flex items-center gap-6">
@@ -33,40 +33,10 @@ export default function Home() {
         </div>
 
         <div className="relative z-10 mx-auto max-w-5xl px-6 text-center">
-          {/* Logo Options Display */}
-          <div className="mb-12 fade-in">
-            <p className="text-sm text-[#737373] uppercase tracking-widest mb-8">Logo Options</p>
-            <div className="flex flex-wrap justify-center gap-12">
-              {/* Logo Option 1: Clean text + emoji */}
-              <div className="flex flex-col items-center gap-3 p-6 rounded-2xl border border-white/5 bg-white/[0.02] hover:border-[#caaf5e]/30 transition-all">
-                <div className="flex items-center gap-3">
-                  <span className="text-4xl rocket-float">🚀</span>
-                  <span className="text-3xl font-bold text-white tracking-tight">Claude Hero</span>
-                </div>
-                <span className="text-xs text-[#737373]">Option 1: Emoji Icon</span>
-              </div>
-
-              {/* Logo Option 2: Integrated rocket typography */}
-              <div className="flex flex-col items-center gap-3 p-6 rounded-2xl border border-white/5 bg-white/[0.02] hover:border-[#caaf5e]/30 transition-all">
-                <div className="flex items-center">
-                  <span className="text-3xl font-bold text-white tracking-tight">Claude</span>
-                  <span className="text-3xl font-bold gradient-text tracking-tight ml-2">Hero</span>
-                  <RocketIconSVG className="w-8 h-8 ml-2 text-[#caaf5e] rocket-float" />
-                </div>
-                <span className="text-xs text-[#737373]">Option 2: Integrated Icon</span>
-              </div>
-
-              {/* Logo Option 3: Abstract rocket badge */}
-              <div className="flex flex-col items-center gap-3 p-6 rounded-2xl border border-white/5 bg-white/[0.02] hover:border-[#caaf5e]/30 transition-all">
-                <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#caaf5e] to-[#9a8540] flex items-center justify-center">
-                    <RocketIconSVG className="w-6 h-6 text-[#0a0a0a]" />
-                  </div>
-                  <span className="text-3xl font-bold text-white tracking-tight">Claude Hero</span>
-                </div>
-                <span className="text-xs text-[#737373]">Option 3: Badge Icon</span>
-              </div>
-            </div>
+          {/* Logo */}
+          <div className="mb-8 fade-in flex items-center justify-center gap-4">
+            <span className="text-6xl md:text-7xl rocket-float">🚀</span>
+            <span className="text-5xl md:text-6xl font-bold text-white tracking-tight">Claude Hero</span>
           </div>
 
           {/* Main headline */}
@@ -343,7 +313,7 @@ export default function Home() {
         <div className="mx-auto max-w-6xl px-6">
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="flex items-center gap-2">
-              <span className="text-2xl">🚀</span>
+              <span className="text-2xl rocket-float">🚀</span>
               <span className="text-lg font-semibold text-white">Claude Hero</span>
             </div>
             <div className="flex items-center gap-6 text-sm text-[#737373]">
