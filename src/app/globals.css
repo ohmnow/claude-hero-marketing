@@ -1,26 +1,95 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Claude Hero Brand Colors */
+  --golden: #caaf5e;
+  --golden-light: #e0d192;
+  --golden-dark: #9a8540;
+
+  /* Background gradients */
+  --bg-dark: #0a0a0a;
+  --bg-card: #141414;
+  --bg-card-hover: #1a1a1a;
+
+  /* Text colors */
+  --text-primary: #f5f5f5;
+  --text-secondary: #a3a3a3;
+  --text-muted: #737373;
+
+  /* Accents */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-golden: rgba(202, 175, 94, 0.3);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-golden: var(--golden);
+  --color-golden-light: var(--golden-light);
+  --color-golden-dark: var(--golden-dark);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+body {
+  background: var(--bg-dark);
+  color: var(--text-primary);
+  font-family: var(--font-sans), system-ui, sans-serif;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
 }
+
+/* Golden glow effect */
+.golden-glow {
+  box-shadow: 0 0 60px rgba(202, 175, 94, 0.15);
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, var(--golden-light) 0%, var(--golden) 50%, var(--golden-dark) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Animated background grid */
+.bg-grid {
+  background-image:
+    linear-gradient(rgba(202, 175, 94, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(202, 175, 94, 0.03) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+/* Code block styling */
+.code-block {
+  background: linear-gradient(135deg, #1a1a1a 0%, #0f0f0f 100%);
+  border: 1px solid var(--border-golden);
+  border-radius: 12px;
+  font-family: var(--font-mono), monospace;
+}
+
+/* Rocket animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(-45deg); }
+  50% { transform: translateY(-10px) rotate(-45deg); }
+}
+
+.rocket-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Subtle fade in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+  animation: fadeIn 0.6s ease-out forwards;
+}
+
+.fade-in-delay-1 { animation-delay: 0.1s; opacity: 0; }
+.fade-in-delay-2 { animation-delay: 0.2s; opacity: 0; }
+.fade-in-delay-3 { animation-delay: 0.3s; opacity: 0; }
+.fade-in-delay-4 { animation-delay: 0.4s; opacity: 0; }
